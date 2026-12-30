@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-面向 **Antigravity Desktop (`agy`)** 的标准插件。支持将**左侧历史会话**、**右侧文件索引栏（Workspace 文件树、本地 Artifacts、目录视图与路径面包屑下拉菜单）**直接拖入对话输入框，自动生成原生引用胶囊（`contextScopeItemMention`）；悬停输入框期间精准隐藏宿主半屏分屏遮罩，同时保留对话区分屏、侧边栏排序与原生点击行为，不修改宿主 `app.asar`。
+面向 **Antigravity Desktop (`agy`)** 的标准插件。支持将左侧历史会话、右侧文件索引栏（Workspace 文件树、本地 Artifacts、目录视图与路径面包屑下拉菜单）直接拖入对话输入框，自动生成原生引用胶囊（`contextScopeItemMention`）；悬停输入框期间精准隐藏宿主半屏分屏遮罩，同时保留对话区分屏、侧边栏排序与原生点击行为，不修改宿主 `app.asar`。
 
 ---
 
